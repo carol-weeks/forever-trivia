@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- Forever Trivia. Copyright (C) 2026 Carol and Josh (jhdrummer3). AGPL-3.0-or-later. -->
+  <rect width="256" height="256" rx="48" fill="#0f1d3a"/>
+  <circle cx="128" cy="128" r="86" fill="none" stroke="#ffffff" stroke-width="10" stroke-dasharray="14 10"/>
+  <defs>
+    <path id="s" d="M0-15l4.4 9 9.9 1.4-7.2 7 1.7 9.9L0 7.6-8.8 12.3l1.7-9.9-7.2-7 9.9-1.4z"/>
+  </defs>
+  <use href="#s" transform="translate(128 42) scale(1.25)" fill="#3b82f6"/>
+  <use href="#s" transform="translate(202 85) scale(1.25)" fill="#e11d48"/>
+  <use href="#s" transform="translate(202 171) scale(1.25)" fill="#f59e0b"/>
+  <use href="#s" transform="translate(128 214) scale(1.25)" fill="#8b5cf6"/>
+  <use href="#s" transform="translate(54 171) scale(1.25)" fill="#10b981"/>
+  <use href="#s" transform="translate(54 85) scale(1.25)" fill="#cbd5e1"/>
+  <path d="M104 104c0-16 11-26 26-26s26 10 26 24c0 12-8 17-15 21-6 3-9 7-9 14v4" fill="none" stroke="#ffd27a" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="132" cy="168" r="9" fill="#ffd27a"/>
+</svg>

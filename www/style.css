@@ -1,0 +1,40 @@
+/* SPDX-License-Identifier: AGPL-3.0-or-later */
+/* Forever Trivia. Copyright (C) 2026 Carol and Josh (jhdrummer3). */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; font-size: 18px; background: #eef4ff; color: #0f1d3a; }
+body.big { font-size: 24px; }
+main { padding: 12px 16px 120px; max-width: 980px; margin: 0 auto; }
+h1 { font-size: 1.6em; margin: 0.3em 0; }
+h1:focus, .reading:focus { outline: 3px dashed #1f4fa8; }
+h2 { font-size: 1.2em; margin: 1em 0 0.3em; }
+.big { font-size: 1.2em; font-weight: bold; }
+button, select, input, textarea { font: inherit; }
+button { display: block; width: 100%; margin: 8px 0; padding: 12px; background: #fff; color: #0f1d3a; border: 3px solid #1f4fa8; border-radius: 14px; text-align: left; cursor: pointer; }
+button:focus-visible, button:hover { background: #d6e6ff; outline: 4px solid #1c71d8; }
+nav { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+nav button { width: auto; flex: 1 1 120px; margin: 0; padding: 8px; text-align: center; font-size: 0.9em; }
+nav button.current { background: #ffd27a; font-weight: bold; }
+.reading { white-space: pre-wrap; line-height: 1.55; background: #fff; padding: 14px; border-radius: 12px; border: 1px solid #b6cbef; }
+.feedback { font-size: 1.2em; padding: 12px; border-radius: 12px; }
+.feedback.right { background: #dff5e1; } .feedback.wrong { background: #ffe6e0; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 600px) { .cols { grid-template-columns: 1fr; } }
+button.done { opacity: 0.6; border-style: dashed; }
+.piano { display: flex; flex-wrap: wrap; gap: 4px; }
+.piano button { width: auto; flex: 1 1 70px; text-align: center; margin: 0; min-height: 80px; }
+.piano button.black { background: #222; color: #fff; }
+label { display: block; margin: 10px 0 4px; }
+input[type=text], input[type=password], select, textarea { width: 100%; padding: 12px; border: 2px solid #1f4fa8; border-radius: 10px; background: #fff; color: inherit; }
+input[type=checkbox] { width: 1.4em; height: 1.4em; vertical-align: middle; }
+input[type=range] { width: 100%; }
+#status { position: fixed; bottom: 0; left: 0; right: 0; margin: 0; padding: 10px 16px; background: #e3ecfb; border-top: 2px solid #1f4fa8; max-height: 30vh; overflow: auto; }
+body.contrast { background: #000; color: #fff; }
+body.contrast button, body.contrast .reading, body.contrast select, body.contrast textarea, body.contrast input { background: #000; color: #ff0; border-color: #ff0; }
+body.contrast button:focus-visible { background: #ff0; color: #000; }
+body.contrast nav button.current { border-width: 6px; }
+body.contrast #status { background: #000; color: #fff; border-color: #ff0; }
+body.contrast .feedback.right, body.contrast .feedback.wrong { background: #000; border: 2px solid #ff0; }
+.digit { font-size: 4em; font-weight: bold; text-align: center; min-height: 1.4em; margin: 0.2em 0; }
+button:disabled { opacity: 0.6; }
+.timer { font-size: 1.3em; font-weight: bold; color: #1f4fa8; margin: 6px 0; }
+body.contrast .timer { color: #ff0; }

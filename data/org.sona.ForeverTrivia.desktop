@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Forever Trivia
+Comment=A trivia board game for blind and sighted players, for 1 to 4 people.
+Exec=forever-trivia
+Icon=org.sona.ForeverTrivia
+Terminal=false
+Categories=Game;BoardGame;
+Keywords=trivia;quiz;board game;questions;accessible;blind;

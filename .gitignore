@@ -5,3 +5,4 @@ mobile/android/release.keystore.password
 windows/build/
 windows/cache/
 linux/__pycache__/
+dist/
